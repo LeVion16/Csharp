@@ -1,0 +1,16 @@
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\bin\Debug\net10.0\Szolofeladatok.exe
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\bin\Debug\net10.0\Szolofeladatok.deps.json
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\bin\Debug\net10.0\Szolofeladatok.runtimeconfig.json
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\bin\Debug\net10.0\Szolofeladatok.runtimeconfig.dev.json
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\bin\Debug\net10.0\Szolofeladatok.dll
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\bin\Debug\net10.0\Szolofeladatok.pdb
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\Szolofeladatok.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\Szolofeladatok.AssemblyInfoInputs.cache
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\Szolofeladatok.AssemblyInfo.cs
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\Szolofeladatok.csproj.CoreCompileInputs.cache
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\Szolofeladatok.dll
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\refint\Szolofeladatok.dll
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\Szolofeladatok.pdb
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\Szolofeladatok.genruntimeconfig.cache
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\ref\Szolofeladatok.dll
+C:\Users\nemet\Documents\dev\Csharp\B_szolo\Szolofeladatok\Szolofeladatok\obj\Debug\net10.0\Szolofel.923A64B4.Up2Date
